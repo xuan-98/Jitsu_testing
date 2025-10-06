@@ -1,0 +1,29 @@
+{
+  "name": "selenium_typescript",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "mocha -r ts-node/register src/testcases/DetailForecastResultPage.ts --reporter mochawesome --timeout 10000",
+    "test:github": "mocha -r ts-node/register src/testcases/GithubAPITesting.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/chai": "^5.2.2",
+    "@types/mocha": "^10.0.10",
+    "@types/node": "^24.6.2",
+    "@types/selenium-webdriver": "^4.35.1",
+    "chai": "^6.2.0",
+    "mocha": "^11.7.4",
+    "mochawesome": "^7.1.4",
+    "selenium-webdriver": "^4.36.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "axios": "^1.12.2",
+    "wd": "^1.14.0"
+  }
+}
